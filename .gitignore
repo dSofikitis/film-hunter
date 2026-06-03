@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Local SQLite database (generated on boot / import — never committed)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.sqlite
+
+# Persisted poster artwork (fetched from TMDB on demand, local cache only)
+data/artworks/
+
+# data/movies.db backups
+/data/backups/
+
+# My local dir for my exported CSVs from IMDb
+exported/
+
+# Environment / secrets
+.env
+
+# Build output
+client/dist/
+dist/
+
+# OS / editor cruft
+.DS_Store
+*.log
+
+# Cached posters live in os.tmpdir(), never here — but ignore any stray copies just in case
+poster-cache/
